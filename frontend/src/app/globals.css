@@ -1165,6 +1165,505 @@ img {
   }
 }
 
+
+
+/* ==============================
+   DAFTAR BERITA
+============================== */
+
+.news-list-container {
+  width: 100%;
+  max-width: 100%;
+}
+
+.news-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.news-list-card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.news-list-card {
+  display: flex;
+  align-items: stretch;
+  gap: 26px;
+  width: 100%;
+  min-height: 175px;
+  padding: 10px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+}
+
+.news-list-card:hover {
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.news-list-image-wrapper {
+  display: block;
+  flex: 0 0 195px;
+  height: 155px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+
+.news-list-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.news-list-card:hover .news-list-image {
+  transform: scale(1.04);
+}
+
+.news-list-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5eee9;
+  color: #328d60;
+  border-radius: 9px;
+}
+
+.news-list-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px 8px 0;
+}
+
+.news-list-date {
+  color: #328d60;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.news-list-body h3 {
+  color: #252525;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 9px;
+}
+
+.news-list-body > a {
+  text-decoration: none;
+}
+
+.news-list-body p {
+  color: #666;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+.news-list-link {
+  color: #328d60;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.news-list-link:hover {
+  color: #f5d547;
+}
+
+/* Pencarian berita */
+
+.news-search {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  margin-bottom: 25px;
+  position: sticky;
+  top: 80px;
+  z-index: 20;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  box-sizing: border-box;
+}
+
+.news-search input {
+  flex: 1;
+  max-width: 640px;
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+}
+
+.news-search input:focus {
+  border-color: #328d60;
+}
+
+.news-search button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 9px;
+  background: #328d60;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.news-search button:hover {
+  background: #26754e;
+}
+
+.news-search button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Tampilan HP */
+
+@media (max-width: 600px) {
+  .news-list-card {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .news-list-image-wrapper {
+    flex: none;
+    width: 100%;
+    height: 190px;
+  }
+
+  .news-list-body {
+    padding: 8px 10px 12px;
+  }
+
+  .news-list-body h3 {
+    font-size: 16px;
+  }
+
+  .news-search button {
+    padding: 12px 16px;
+  }
+}
+
+/* Header dan pencarian tetap saat halaman di-scroll */
+.news-list-toolbar {
+  position: sticky;
+  top: 80px;
+  z-index: 20;
+  background: #ffffff;
+  padding: 20px 0 15px;
+  margin-bottom: 20px;
+}
+
+.news-list-toolbar .section-heading {
+  display: block;
+  margin-bottom: 0;
+}
+
+.news-list-toolbar .section-label,
+.news-list-toolbar h2,
+.news-list-toolbar p {
+  /* Tetap mengikuti styling sebelumnya */
+}
+
+.news-list-toolbar .news-search {
+  margin: 20px 0 0;
+}
+
+
+
+
+
+/* ==============================
+   HALAMAN DETAIL BERITA
+============================== */
+
+.article-section {
+  padding: 25px 0 80px;
+}
+
+.article-container {
+  max-width: 1200px;
+}
+
+/* BREADCRUMB */
+
+.article-breadcrumb {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-bottom: 25px;
+  color: #328d60;
+  font-size: 13px;
+}
+
+.article-breadcrumb a {
+  color: #328d60;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.article-breadcrumb a:hover {
+  color: #f5d547;
+}
+
+.article-breadcrumb-current {
+  color: #777;
+}
+
+/* HEADER BERITA */
+
+.article-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 30px;
+  margin-bottom: 45px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--profile-primary) 0%, var(--profile-primary-dark) 70%, #145332 100%);
+  color: white;
+  overflow: hidden;
+}
+
+.article-hero-info {
+  min-width: 0;
+}
+
+.article-hero-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: #f5d547;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.article-hero-info h1 {
+  margin: 0 0 30px;
+  color: white;
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -2px;
+}
+
+.article-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.article-meta > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.article-meta > div > span {
+  font-size: 15px;
+}
+
+.article-meta p {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 12px;
+}
+
+.article-meta strong {
+  color: white;
+  font-size: 13px;
+}
+
+.article-hero-image-wrapper {
+  width: 100%;
+  height: 315px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.article-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* LAYOUT ISI DAN SIDEBAR */
+
+.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  align-items: start;
+  gap: 35px;
+  overflow: visible;
+}
+
+.article-main {
+  min-width: 0;
+}
+
+.article-summary {
+  padding: 0;
+  margin: 0 0 22px;
+  background: transparent;
+  border: none;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.article-body {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.9;
+  white-space: pre-line;
+  text-align: justify;
+}
+
+/* SIDEBAR BERITA LAINNYA */
+
+.article-sidebar {
+  min-width: 0;
+  position: -webkit-sticky;
+  position: sticky;
+  top: 100px;
+  align-self: start;
+  height: fit-content;
+}
+
+.article-related-title {
+  padding-bottom: 12px;
+  margin: 0 0 5px;
+  border-bottom: 1px solid #ccc;
+  color: #202020;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.article-related-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.article-related-item {
+  display: block;
+  padding: 17px 0;
+  border-bottom: 1px solid #ccc;
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.article-related-item h4 {
+  margin: 0 0 8px;
+  color: #333;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.5;
+  transition: color 0.3s ease;
+}
+
+.article-related-item span {
+  color: #888;
+  font-size: 11px;
+}
+
+.article-related-item:hover h4 {
+  color: #2d8e59;
+}
+
+/* TOMBOL KEMBALI */
+
+.article-back {
+  display: inline-block;
+  margin-top: 35px;
+  color: #328d60;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.article-back:hover {
+  color: #f5d547;
+}
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 900px) {
+  .article-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .article-hero-info h1 {
+    text-align: center;
+  }
+
+  .article-hero-image-wrapper {
+    height: 300px;
+  }
+
+  .article-layout {
+    grid-template-columns: minmax(0, 1.6fr) minmax(220px, 1fr);
+    gap: 25px;
+  }
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 600px) {
+  .article-section {
+    padding: 25px 0 55px;
+  }
+
+  .article-hero {
+    padding: 22px;
+    gap: 22px;
+  }
+
+  .article-hero-info h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+
+  .article-hero-image-wrapper {
+    height: 220px;
+  }
+
+  .article-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .article-summary,
+  .article-body {
+    font-size: 14px;
+  }
+
+  .article-related-title {
+    font-size: 18px;
+  }
+}
+
 /* =========================
    HALAMAN PROFIL SEKOLAH
 ========================= */
@@ -2146,5 +2645,130 @@ img {
 
   .contact-card {
     padding: 20px;
+  }
+}
+
+/* HALAMAN GURU DAN TENAGA PENDIDIK */
+
+.teacher-section {
+  padding: 75px 0;
+}
+
+.teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 25px;
+  margin-top: 35px;
+}
+
+.teacher-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.teacher-card:hover {
+  transform: translateY(-5px);
+  box-shadow: none;
+}
+
+/* FOTO GURU BULAT */
+
+.teacher-photo-wrapper {
+  width: 170px;
+  height: 170px;
+  flex-shrink: 0;
+  overflow: hidden;
+  margin-bottom: 22px;
+  border-radius: 50%;
+  background: #edf4f5;
+  border: 4px solid #e8f5ed;
+}
+
+.teacher-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+}
+
+.teacher-photo-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: #2d8e59;
+  border-radius: 50%;
+  font-size: 55px;
+  font-weight: 700;
+}
+
+/* INFORMASI GURU */
+
+.teacher-info {
+  width: 100%;
+}
+
+.teacher-position {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 6px 14px;
+  background: #edf4f5;
+  color: #2d8e59;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.teacher-info h3 {
+  margin-bottom: 10px;
+  color: #173d63;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+.teacher-subject {
+  color: #555;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.teacher-description {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .teacher-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .teacher-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .teacher-section {
+    padding: 45px 0;
+  }
+
+  .teacher-photo-wrapper {
+    width: 150px;
+    height: 150px;
   }
 }
