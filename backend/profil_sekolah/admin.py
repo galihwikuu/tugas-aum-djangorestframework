@@ -22,6 +22,8 @@ class ProfilSekolahAdmin(admin.ModelAdmin):
     list_display = (
         'nama_sekolah',
         'nama_singkat',
+        'nama_kepala_sekolah',
+        'jabatan_kepala_sekolah',
         'email',
         'nomor_telepon',
         'diperbarui_pada',
@@ -62,6 +64,14 @@ class ProfilSekolahAdmin(admin.ModelAdmin):
                 'latitude',
                 'longitude',
                 'google_maps_url',
+            ),
+        }),
+        ('Kepala Sekolah', {
+            'fields': (
+                'nama_kepala_sekolah',
+                'jabatan_kepala_sekolah',
+                'sambutan_kepala_sekolah',
+                'foto_kepala_sekolah',
             ),
         }),
         ('Informasi Sistem', {

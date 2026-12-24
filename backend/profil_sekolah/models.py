@@ -44,6 +44,16 @@ class ProfilSekolah(models.Model):
     email = models.EmailField(blank=True)
     nomor_telepon = models.CharField(max_length=20, blank=True)
 
+    nama_kepala_sekolah = models.CharField(max_length=150, blank=True)
+    jabatan_kepala_sekolah = models.CharField(max_length=100, blank=True)
+    sambutan_kepala_sekolah = models.TextField(blank=True)
+    foto_kepala_sekolah = models.ImageField(
+        upload_to='sekolah/kepala_sekolah/',
+        blank=True,
+        null=True,
+        max_length=255,
+    )
+
     latitude = models.DecimalField(
         max_digits=10,
         decimal_places=7,
