@@ -297,6 +297,110 @@
   }
 },
 {
+  "model": "akademik.ekstrakurikuler",
+  "pk": 5,
+  "fields": {
+    "nama": "Sepak Bola",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Kegiatan olahraga sepak bola untuk mengembangkan bakat berprestasi.",
+    "jadwal": "Selasa 15.00 - 17.00",
+    "pembina": "Pak Rudi Hartono",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.125Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 6,
+  "fields": {
+    "nama": "Badminton",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Latihan bulu tangkis untuk melatih refleks dan kecepatan gerak siswa.",
+    "jadwal": "Kamis 14.00 - 16.00",
+    "pembina": "Bu Lina Marlina",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.128Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 7,
+  "fields": {
+    "nama": "Paskibraka",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Pasukan pengibar bendera pusaka untuk melatih kesetiaan dan cinta tanah air.",
+    "jadwal": "Senin 07.00 - 09.00",
+    "pembina": "Pak Agus Supriyanto",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.131Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 8,
+  "fields": {
+    "nama": "Musik",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Kegiatan musik untuk melatih kreativitas dan bakat bermain alat musik siswa.",
+    "jadwal": "Rabu 14.00 - 16.00",
+    "pembina": "Bu Maya Sari",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.134Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 9,
+  "fields": {
+    "nama": "Robotika",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Pemrograman dan pembuatan robot untuk melatih pemikiran komputasi siswa.",
+    "jadwal": "Jumat 15.00 - 17.00",
+    "pembina": "Pak Dedi Kurniawan",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.137Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 10,
+  "fields": {
+    "nama": "Bahasa Inggris",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Pelatihan berbicara Bahasa Inggris untuk keterampilan berkomunikasi internasional.",
+    "jadwal": "Sabtu 09.00 - 11.00",
+    "pembina": "Bu Ratna Dewi",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.140Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 11,
+  "fields": {
+    "nama": "Pencak Silat",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Bela diri tradisional Indonesia untuk melatih disiplin dan pertahanan diri.",
+    "jadwal": "Selasa 14.00 - 16.00",
+    "pembina": "Pak Haryono",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.143Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 12,
+  "fields": {
+    "nama": "Seni Rupa",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Menggambar dan melukis untuk melatih kreativitas serta ekspresi artistik siswa.",
+    "jadwal": "Kamis 15.00 - 17.00",
+    "pembina": "Bu Intan Permata",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.146Z"
+  }
+},
+{
   "model": "akademik.fasilitas",
   "pk": 1,
   "fields": {

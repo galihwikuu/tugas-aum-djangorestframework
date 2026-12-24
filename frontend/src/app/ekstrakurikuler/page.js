@@ -1,5 +1,6 @@
 
-import { getEkstrakurikuler, getMediaUrl } from "@/services/akademikService";
+import { getEkstrakurikuler } from "@/services/akademikService";
+import EkstrakurikulerPagination from "@/components/EkstrakurikulerPagination";
 
 export default async function EkstrakurikulerPage() {
   const ekstrakurikuler = await getEkstrakurikuler();
@@ -31,34 +32,7 @@ export default async function EkstrakurikulerPage() {
           </div>
 
           {ekstrakurikuler.length > 0 ? (
-            <div className="extracurricular-grid">
-              {ekstrakurikuler.map((item) => (
-                <article
-                  className="extracurricular-card"
-                  key={item.id}
-                >
-                  {item.gambar ? (
-                    <img
-                      src={getMediaUrl(item.gambar)}
-                      alt={item.nama}
-                      className="extracurricular-image"
-                    />
-                  ) : (
-                    <div className="extracurricular-placeholder">
-                      Kegiatan Sekolah
-                    </div>
-                  )}
-
-                  <div className="extracurricular-body">
-                    <h3>{item.nama}</h3>
-                    <p>
-                      {item.deskripsi ||
-                        "Deskripsi kegiatan belum tersedia."}
-                    </p>
-                  </div>
-                </article>
-              ))}
-            </div>
+            <EkstrakurikulerPagination ekstrakurikuler={ekstrakurikuler} />
           ) : (
             <p className="empty-news">
               Belum ada kegiatan ekstrakurikuler yang tersedia.

@@ -2325,8 +2325,8 @@ img {
   margin: 0;
 }
 
-/* CAROUSEL FASILITAS */
-.fasilitas-grid {
+/* CAROUSEL FASILITAS (hanya di halaman beranda) */
+.fasilitas-section .fasilitas-grid {
   display: flex;
   flex-wrap: nowrap;
   gap: 24px;
@@ -2337,11 +2337,11 @@ img {
   cursor: grab;
 }
 
-.fasilitas-grid::-webkit-scrollbar {
+.fasilitas-section .fasilitas-grid::-webkit-scrollbar {
   display: none;
 }
 
-.fasilitas-grid .fasilitas-card {
+.fasilitas-section .fasilitas-grid .fasilitas-card {
   flex: 0 0 300px;
   min-width: 0;
 }
