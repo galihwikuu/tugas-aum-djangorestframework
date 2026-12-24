@@ -43,16 +43,33 @@ export default async function Footer() {
           <Link href="/">Beranda</Link>
           <Link href="/profil">Profil Sekolah</Link>
           <Link href="/berita">Berita</Link>
+          <Link href="/fasilitas">Fasilitas</Link>
           <Link href="/ekstrakurikuler">Ekstrakurikuler</Link>
           <Link href="/kontak">Kontak</Link>
         </div>
 
         {/* ALAMAT */}
         <div className="footer-contact">
-          <h4>Alamat</h4>
+          <h4>Alamat & Lokasi</h4>
           <p className="footer-address">
             {sekolah?.alamat || "-"}
           </p>
+          {sekolah?.alamat && (
+            <div className="footer-map-container">
+              <iframe
+                title={`Lokasi ${sekolah?.nama_sekolah || "Sekolah"}`}
+                src={`https://maps.google.com/maps?q=${encodeURIComponent(
+                  sekolah.alamat
+                )}&output=embed`}
+                width="100%"
+                height="130"
+                style={{ border: 0 }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          )}
         </div>
 
       </div>
