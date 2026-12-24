@@ -66,24 +66,11 @@ export default async function ProfilPage() {
           <div className="profile-intro">
             <div className="section-header">
               <span className="section-label">Tentang Sekolah</span>
-              <h2>Sejarah Singkat</h2>
+              <h2>SMK Muhammadiyah 6 Karanganyar</h2>
             </div>
             <p className="lead">
               {sekolah.tentang_sekolah || "Deskripsi sekolah belum tersedia."}
             </p>
-          </div>
-
-          {/* SEJARAH - TIMELINE */}
-          <div className="timeline">
-            <div className="timeline-item">
-              <div className="timeline-marker"></div>
-              <div className="timeline-content">
-                <h3>Perjalanan Kami</h3>
-                <p>
-                  {sekolah.sejarah || "Informasi sejarah belum tersedia."}
-                </p>
-              </div>
-            </div>
           </div>
 
           {/* VISI & MISI */}

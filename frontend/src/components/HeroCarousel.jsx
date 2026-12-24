@@ -18,7 +18,7 @@ export default function HeroCarousel({ slides, nama, deskripsi }) {
   const activeSlide = slideList.length ? slideList[activeIndex] : null;
 
   return (
-    <section className="hero hero-carousel">
+    <section className="hero hero-carousel" id="hero">
       <div className="hero-slides">
         {slideList.length ? (
           slideList.map((slide, i) => (
