@@ -4,6 +4,7 @@ import { getProfilSekolah } from "@/services/sekolahService";
 import { getBerita } from "@/services/beritaService";
 import { getFasilitas, getMediaUrl } from "@/services/akademikService";
 import HeroCarousel from "@/components/HeroCarousel";
+import SambutanKepalaSekolah from "@/components/SambutanKepalaSekolah";
 
 function formatTanggal(tanggal) {
   if (!tanggal) return "Tanggal belum tersedia";
@@ -53,6 +54,8 @@ export default async function Home() {
         nama={sekolah?.nama_sekolah}
         deskripsi={sekolah?.deskripsi}
       />
+
+      <SambutanKepalaSekolah sekolah={sekolah} />
 
       {/* SECTION BERITA */}
       <section className="news-section">
