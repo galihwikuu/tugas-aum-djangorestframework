@@ -295,20 +295,22 @@ img {
 }
 
 .mobile-sidebar-overlay {
-  display: none;
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(4px);
   z-index: 90;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0.35s ease;
 }
 
 .mobile-sidebar-overlay.open {
-  display: block;
+  opacity: 1;
+  visibility: visible;
 }
 
 .mobile-sidebar {
-  display: none;
   position: fixed;
   top: 0;
   left: 0;
@@ -318,15 +320,39 @@ img {
   background: #ffffff;
   z-index: 100;
   transform: translateX(-100%);
-  transition: transform 0.35s ease;
-  box-shadow: 4px 0 20px rgba(0, 0, 0, 0.15);
+  visibility: hidden;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+  box-shadow: 4px 0 25px rgba(0, 0, 0, 0.15);
   overflow-y: auto;
   padding-bottom: 40px;
 }
 
 .mobile-sidebar.open {
-  display: block;
   transform: translateX(0);
+  visibility: visible;
+}
+
+.mobile-sidebar.open .mobile-nav-link {
+  animation: slideInLeft 0.4s ease forwards;
+}
+
+.mobile-sidebar.open .mobile-nav-link:nth-child(1) { animation-delay: 0.05s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(2) { animation-delay: 0.1s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(3) { animation-delay: 0.15s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(4) { animation-delay: 0.2s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(5) { animation-delay: 0.25s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(6) { animation-delay: 0.3s; }
+.mobile-sidebar.open .mobile-nav-link:nth-child(7) { animation-delay: 0.35s; }
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 .mobile-sidebar-header {
@@ -498,13 +524,13 @@ FOOTER
 
 .footer-map-container {
   width: 100%;
-  max-width: 360px;
-  aspect-ratio: 16 / 10;
-  margin-top: 5px;
+  max-width: 100%;
+  height: 180px;
+  margin-top: 8px;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 10px;
   border: 1px solid rgba(255, 255, 255, 0.2);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
 }
 
 .footer-map-container iframe {
@@ -633,39 +659,88 @@ FOOTER
 
 @media (max-width: 768px) {
   .footer {
-    padding-top: 45px;
+    padding-top: 40px;
     margin-top: 55px;
   }
 
   .footer-content {
-    grid-template-columns: 1fr 1fr;
-    gap: 35px;
-    padding-bottom: 40px;
-  }
-
-  .footer-about {
-    grid-column: 1 / -1;
-  }
-  .footer-contact {
-  grid-column: 1 / -1;
-  }
-  
-  .footer-map-container {
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 480px) {
-  .footer-content {
     grid-template-columns: 1fr;
-    gap: 30px;
+    gap: 28px;
+    padding: 0 0 32px;
+    text-align: center;
   }
 
-  .footer-about {
+  .footer-about,
+  .footer-navigation,
+  .footer-contact {
     grid-column: auto;
+    align-items: center;
+  }
+
+  .footer-logo {
+    margin: 0 auto 14px;
+  }
+
+  .footer-about p,
+  .footer-description,
+  .footer-address {
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .footer-navigation,
+  .footer-contact {
+    padding-top: 28px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .footer-navigation {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    gap: 14px 20px;
+  }
+
+  .footer-navigation h4 {
+    grid-column: 1 / -1;
+    margin-bottom: 6px;
+  }
+
+  .footer-contact {
+    gap: 14px;
+  }
+
+  .footer-contact h4 {
+    margin-bottom: 4px;
+  }
+
+  .footer-contact p {
+    align-items: center;
+    margin: 0;
+  }
+
+  .footer-contact-item {
+    justify-content: center;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-map-container {
+    max-width: 420px;
+    height: 200px;
+  }
+
+  .footer::before {
+    width: 200px;
+    height: 200px;
+  }
+
+  .footer::after {
+    width: 160px;
+    height: 160px;
   }
 }
-
 
 /* HERO SECTION */
 
@@ -917,7 +992,7 @@ FOOTER
 .sambutan-jabatan {
   font-size: 15px;
   font-weight: 500;
-  color: var(--profile-primary-dark);
+  color:var(--secondary);
   margin: 0 0 20px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -938,20 +1013,28 @@ FOOTER
 
 @media (max-width: 768px) {
   .sambutan-section {
-    padding: 60px 0;
+    padding: 48px 0;
   }
 
   .sambutan-grid {
     grid-template-columns: 1fr;
-    gap: 24px;
+    gap: 20px;
     text-align: center;
   }
 
   .sambutan-foto-wrapper {
-    margin: 0 auto 12px;
+    margin: 0 auto 8px;
+    padding: 6px;
+  }
+
+  .sambutan-foto {
+    width: 150px;
+    height: 150px;
+    border-width: 4px;
   }
 
   .sambutan-jabatan {
+    font-size: 13px;
     margin: 0 0 16px;
   }
 
@@ -960,10 +1043,11 @@ FOOTER
   }
 
   .sambutan-teks {
+    font-size: 15px;
+    line-height: 1.75;
     text-align: center;
   }
 }
-
 
 /* =========================
    NEWS SECTION
@@ -2198,8 +2282,8 @@ FOOTER
 
 .value-card:hover {
   transform: translateY(-6px);
-  border-color: var(--profile-primary);
-  box-shadow: 0 12px 32px rgba(45, 142, 89, 0.12);
+  border-color: #0b3d91;
+  box-shadow: 0 12px 32px rgba(11, 61, 145, 0.15);
 }
 
 .value-icon {
@@ -2213,7 +2297,7 @@ FOOTER
   background: var(--gradient-sekolah);
   color: #ffffff;
   font-size: 24px;
-  box-shadow: 0 4px 12px rgba(45, 142, 89, 0.3);
+  box-shadow: 0 4px 12px rgba(11, 61, 145, 0.3);
 }
 
 .value-body h2 {
@@ -2252,8 +2336,8 @@ FOOTER
 }
 
 .value-card.open {
-  border-color: var(--profile-primary);
-  box-shadow: 0 12px 32px rgba(45, 142, 89, 0.12);
+  border-color: #0b3d91;
+  box-shadow: 0 12px 32px rgba(11, 61, 145, 0.15);
 }
 
 .card-tooltip {
@@ -2289,6 +2373,166 @@ FOOTER
   }
 }
 
+.profile-intro p.lead {
+  font-size: 16px;
+}
+
+@media (max-width: 600px) {
+  .profile-section {
+    padding: 56px 0;
+  }
+
+  .profile-intro {
+    margin-bottom: 48px;
+  }
+
+  .profile-intro p.lead {
+    font-size: 14px;
+    line-height: 1.75;
+    text-align: justify;
+  }
+}
+
+/* KONTAK */
+.school-contact .contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.school-contact .contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 20px 14px;
+  text-align: center;
+  background: var(--profile-surface);
+  border: 1px solid var(--profile-border);
+  border-radius: 14px;
+}
+
+.school-contact .contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0 0 10px;
+  border-radius: 12px;
+  background: var(--gradient-sekolah);
+  color: #ffffff;
+  font-size: 18px;
+}
+
+.school-contact .contact-card span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--profile-text);
+}
+
+.school-contact .contact-card p {
+  width: 100%;
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--profile-muted);
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .school-contact .contact-grid {
+    gap: 8px;
+  }
+
+  .school-contact .contact-card {
+    padding: 12px 6px;
+    border-radius: 10px;
+  }
+
+  .school-contact .contact-icon {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  .school-contact .contact-card span {
+    font-size: 10px;
+  }
+
+  .school-contact .contact-card p {
+    font-size: 9.5px;
+    line-height: 1.5;
+  }
+
+  .school-contact .maps-embed iframe {
+    height: 250px;
+  }
+}
+
+/* VISI & MISI MOBILE */
+@media (max-width: 600px) {
+  .profile-values {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 48px;
+  }
+
+  .value-card {
+    gap: 12px;
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .value-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    font-size: 17px;
+  }
+
+  .value-body {
+    min-width: 0;
+  }
+
+  .value-body h2 {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .value-body p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .value-body .value-caption {
+    font-size: 11px;
+    margin-top: 4px;
+  }
+
+  .card-tooltip {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .profile-values .value-card .value-icon {
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+    border-radius: 8px;
+    font-size: 13px;
+  }
+
+  .profile-values .value-card .value-icon svg,
+  .profile-values .value-card .value-icon img {
+    width: 16px;
+    height: 16px;
+  }
+}
 /* FASILITAS SECTION */
 
 .fasilitas-section {
@@ -2466,27 +2710,27 @@ FOOTER
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 10px;
-  margin-top: 45px;
+  gap: 8px;
+  margin-top: 40px;
   flex-wrap: wrap;
 }
 
 .pagination-numbers {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .pagination-button,
 .pagination-number {
-  min-width: 42px;
-  height: 42px;
-  padding: 0 14px;
+  min-width: 34px;
+  height: 34px;
+  padding: 0 10px;
   border: 1px solid #dce5e8;
-  border-radius: 8px;
+  border-radius: 6px;
   background: white;
   color: #173d63;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -2494,15 +2738,15 @@ FOOTER
 
 .pagination-button:hover:not(:disabled),
 .pagination-number:hover {
-  background: #087d75;
+  background: var(--gradient-sekolah-hover);
   color: white;
-  border-color: #087d75;
+  border-color: var(--gradient-sekolah-hover);
 }
 
 .pagination-number.active {
-  background: #087d75;
+  background: var(--gradient-sekolah);
   color: white;
-  border-color: #087d75;
+  border-color: var(--gradient-sekolah);
 }
 
 .pagination-button:disabled {
@@ -2544,11 +2788,81 @@ FOOTER
 
 @media (max-width: 600px) {
   .fasilitas-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 22px;
   }
 
-  .fasilitas-section {
-    padding: 45px 0;
+  .fasilitas-card {
+    min-width: 0;
+    border-radius: 8px;
+  }
+
+  .fasilitas-image,
+  .fasilitas-placeholder {
+    height: 85px;
+  }
+
+  .fasilitas-placeholder {
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .fasilitas-body {
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .fasilitas-body h3 {
+    margin: 0 0 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .fasilitas-description {
+    margin: 0;
+    font-size: 9.5px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* CARD FASILITAS MOBILE (beranda) */
+@media (max-width: 600px) {
+  .fasilitas-section .fasilitas-grid {
+    gap: 14px;
+    margin-top: 22px;
+  }
+
+  .fasilitas-section .fasilitas-grid .fasilitas-card {
+    flex: 0 0 220px;
+  }
+
+  .fasilitas-section .fasilitas-image,
+  .fasilitas-section .fasilitas-placeholder {
+    height: 135px;
+  }
+
+  .fasilitas-section .fasilitas-body {
+    padding: 14px;
+    gap: 6px;
+  }
+
+  .fasilitas-section .fasilitas-body h3 {
+    font-size: 15px;
+  }
+
+  .fasilitas-section .fasilitas-description {
+    font-size: 12px;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
   }
 }
 
@@ -2630,6 +2944,52 @@ FOOTER
   }
 }
 
+/* EKSTRAKURIKULER MOBILE: 3 KOLOM */
+@media (max-width: 600px) {
+  .extracurricular-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  .extracurricular-card {
+    min-width: 0;
+    border-radius: 8px;
+  }
+
+  .extracurricular-image,
+  .extracurricular-placeholder {
+    height: 85px;
+  }
+
+  .extracurricular-placeholder {
+    font-size: 10px;
+    text-align: center;
+  }
+
+  .extracurricular-body {
+    padding: 8px 6px;
+    text-align: center;
+  }
+
+  .extracurricular-body h3 {
+    margin: 0 0 4px;
+    font-size: 11px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .extracurricular-body p {
+    margin: 0;
+    font-size: 9.5px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
 /* VISI & MISI */
 .profile-values {
   display: grid;
@@ -2656,8 +3016,8 @@ FOOTER
 
 .value-card:hover {
   transform: translateY(-6px);
-  border-color: var(--profile-primary);
-  box-shadow: 0 12px 32px rgba(45, 142, 89, 0.12);
+  border-color: #0b3d91;
+  box-shadow: 0 12px 32px rgba(11, 61, 145, 0.15);
 }
 
 .value-icon {
@@ -2671,7 +3031,7 @@ FOOTER
   background: var(--gradient-sekolah);
   color: #ffffff;
   font-size: 24px;
-  box-shadow: 0 4px 12px rgba(45, 142, 89, 0.3);
+  box-shadow: 0 4px 12px rgba(11, 61, 145, 0.3);
 }
 
 .value-body h2 {
@@ -2710,8 +3070,8 @@ FOOTER
 }
 
 .value-card.open {
-  border-color: var(--profile-primary);
-  box-shadow: 0 12px 32px rgba(45, 142, 89, 0.12);
+  border-color: #0b3d91;
+  box-shadow: 0 12px 32px rgba(11, 61, 145, 0.15);
 }
 
 .card-tooltip {
@@ -2773,8 +3133,8 @@ FOOTER
 
 .contact-card:hover {
   transform: translateY(-4px);
-  border-color: var(--profile-primary);
-  box-shadow: 0 8px 24px rgba(45, 142, 89, 0.1);
+  border-color: #0b3d91;
+  box-shadow: 0 8px 24px rgba(11, 61, 145, 0.12);
 }
 
 .contact-icon {
@@ -2784,15 +3144,15 @@ FOOTER
   align-items: center;
   justify-content: center;
   border-radius: 12px;
-  background: rgba(45, 142, 89, 0.1);
-  color: var(--profile-primary);
+  background: rgba(11, 61, 145, 0.1);
+  color: #0b3d91;
   font-size: 20px;
 }
 
 .contact-card span {
   font-size: 12px;
   font-weight: 700;
-  color: var(--profile-primary-dark);
+  color: #0b3d91;
   text-transform: uppercase;
   letter-spacing: 0.8px;
 }
@@ -3143,6 +3503,57 @@ FOOTER
   .teacher-photo-wrapper {
     width: 150px;
     height: 150px;
+  }
+}
+
+/* GURU MOBILE: 3 KOLOM */
+@media (max-width: 600px) {
+  .teacher-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px 8px;
+    margin-top: 22px;
+  }
+
+  .teacher-card {
+    min-width: 0;
+    padding: 0;
+  }
+
+  .teacher-photo-wrapper {
+    width: 100%;
+    max-width: 105px;
+    height: auto;
+    aspect-ratio: 1;
+    margin-bottom: 8px;
+    border-width: 3px;
+  }
+
+  .teacher-photo-placeholder {
+    font-size: 28px;
+  }
+
+  .teacher-position {
+    margin-bottom: 5px;
+    padding: 3px 7px;
+    font-size: 9px;
+    line-height: 1.4;
+  }
+
+  .teacher-info h3 {
+    margin: 0 0 4px;
+    font-size: 12px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+
+  .teacher-subject {
+    margin-bottom: 0;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  .teacher-description {
+    display: none;
   }
 }
 

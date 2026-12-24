@@ -21,23 +21,11 @@ export default function Navbar({ sekolah }) {
     <>
       <header className="navbar">
         <div className="container navbar-container">
-          <button
-            type="button"
-            className="nav-hamburger"
-            onClick={toggleMobileMenu}
-            aria-label="Buka menu"
-            aria-expanded={isMobileMenuOpen}
-          >
-            <span className="hamburger-line"></span>
-            <span className="hamburger-line"></span>
-            <span className="hamburger-line"></span>
-          </button>
-
           <Link href="/" className="navbar-brand">
             {sekolah?.logo ? (
               <img
                 src={getMediaUrl(sekolah.logo)}
-                alt={`Logo ${sekolah.nama_sekolah}`}
+                alt={`Logo ${sekolah?.nama_sekolah || "Sekolah"}`}
                 className="brand-image"
               />
             ) : (
@@ -53,6 +41,18 @@ export default function Navbar({ sekolah }) {
               </span>
             </div>
           </Link>
+
+          <button
+            type="button"
+            className="nav-hamburger"
+            onClick={toggleMobileMenu}
+            aria-label="Buka menu"
+            aria-expanded={isMobileMenuOpen}
+          >
+            <span className="hamburger-line"></span>
+            <span className="hamburger-line"></span>
+            <span className="hamburger-line"></span>
+          </button>
 
           <nav className="nav-links">
             <Link href="/" className="nav-link" onClick={closeMobileMenu}>
@@ -102,8 +102,17 @@ export default function Navbar({ sekolah }) {
         className={`mobile-sidebar ${isMobileMenuOpen ? "open" : ""}`}
       >
         <div className="mobile-sidebar-header">
+          <div style={{ width: "24px" }} aria-hidden="true" />
           <Link href="/" className="mobile-brand" onClick={closeMobileMenu}>
-            {sekolah?.nama_sekolah || "Website Sekolah"}
+            {sekolah?.logo ? (
+              <img
+                src={getMediaUrl(sekolah.logo)}
+                alt={`Logo ${sekolah?.nama_sekolah || "Sekolah"}`}
+                style={{ height: "50px", width: "auto", objectFit: "contain", display: "block" }}
+              />
+            ) : (
+              <span>{sekolah?.nama_sekolah || "Website Sekolah"}</span>
+            )}
           </Link>
           <button
             type="button"

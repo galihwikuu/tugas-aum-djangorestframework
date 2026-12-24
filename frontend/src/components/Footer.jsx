@@ -39,7 +39,7 @@ export default async function Footer() {
 
         {/* NAVIGASI */}
         <div className="footer-navigation">
-          <h4>Profil</h4>
+          <h4>Tautan Cepat</h4>
           <Link href="/">Beranda</Link>
           <Link href="/profil">Profil Sekolah</Link>
           <Link href="/berita">Berita</Link>
@@ -62,7 +62,7 @@ export default async function Footer() {
                   sekolah.alamat
                 )}&output=embed`}
                 width="100%"
-                height="130"
+                height="100%"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"

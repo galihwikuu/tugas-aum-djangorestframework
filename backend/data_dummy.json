@@ -3,7 +3,7 @@
   "model": "auth.user",
   "fields": {
     "password": "pbkdf2_sha256$1500000$DHujOYPY5bgWMcIqV3BmXf$bneCmk+VvlGNVlNt4MPcqEDGsFJCGLM/whUDc6N/fLE=",
-    "last_login": "2026-12-05T07:59:51.138Z",
+    "last_login": "2026-12-24T05:46:58.197Z",
     "is_superuser": true,
     "username": "admin",
     "first_name": "",
@@ -17,56 +17,52 @@
   }
 },
 {
-  "model": "sessions.session",
-  "pk": "cqeae4v2oxg6m77cyv6fquwr8gbcxj62",
+  "model": "profil_sekolah.heroslide",
+  "pk": 6,
   "fields": {
-    "session_data": ".eJxVjMsOwiAQRf-FtSEww0Bw6d5vIMNLqoYmpV0Z_12bdKHbe865LxF4W1vYRlnClMVZaHH63SKnR-k7yHfut1mmua_LFOWuyIMOeZ1zeV4O9--g8WjfmisnJGIFKZJzVgFg8oAEiNoX7bhWU7Vna9GRscpYzMTAVIFMzOL9AcgFNv8:1xZkgR:GHbwHUJc8zS61wNMiH8TJ6opir_CH-h-ppFe2TOfkrQ",
-    "expire_date": "2026-12-19T07:59:51.143Z"
+    "sekolah": 2,
+    "image": "sekolah/hero/IMG_5036.JPG",
+    "caption": "",
+    "order": 0,
+    "is_active": true,
+    "created_at": "2026-12-24T11:43:32.517Z"
   }
 },
 {
   "model": "profil_sekolah.heroslide",
-  "pk": 4,
+  "pk": 7,
   "fields": {
-    "sekolah": 1,
-    "image": "sekolah/hero/IMG_9625_wtK8WF0.jpeg",
+    "sekolah": 2,
+    "image": "sekolah/hero/DSC02751.JPG",
     "caption": "",
     "order": 0,
     "is_active": true,
-    "created_at": "2026-12-05T18:07:25.422Z"
-  }
-},
-{
-  "model": "profil_sekolah.heroslide",
-  "pk": 5,
-  "fields": {
-    "sekolah": 1,
-    "image": "sekolah/hero/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
-    "caption": "",
-    "order": 0,
-    "is_active": true,
-    "created_at": "2026-12-05T18:07:25.426Z"
+    "created_at": "2026-12-24T11:43:32.526Z"
   }
 },
 {
   "model": "profil_sekolah.profilsekolah",
-  "pk": 1,
+  "pk": 2,
   "fields": {
-    "nama_sekolah": "SMA MUHAMMADIYAH 5 KARANGANYAR",
-    "nama_singkat": "SMA Muh 5",
-    "deskripsi": "INSAN YANG ISLAMI, MANDIRI, BERAKHLAQUL KARIMAH, BERWAWASAN GLOBAL",
-    "tentang_sekolah": "ini tentang sekolah SMA Muhammadiyah 5 Karanganyar",
-    "sejarah": "dibangun pada tahun 1987",
-    "visi": "test visi",
-    "misi": "test misi",
-    "logo": "sekolah/logo/Logo_Muhammadiyah.png",
-    "alamat": "Karanganyar, Jawa Tengah",
-    "email": "smamuh3@gmail.com",
-    "nomor_telepon": "085642362610",
-    "latitude": "2.0000000",
-    "longitude": "3.0000000",
-    "google_maps_url": "https://maps.app.goo.gl/qCMS7Urb2cX4X9YVA",
-    "diperbarui_pada": "2026-12-05T19:41:15.953Z"
+    "nama_sekolah": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "nama_singkat": "SMKMUH6KRG",
+    "deskripsi": "Berakhlak Mulia, Kompeten, dan Siap Berkarya",
+    "tentang_sekolah": "SMK Muhammadiyah 6 Karanganyar merupakan lembaga pendidikan kejuruan yang berkomitmen mencetak generasi muda berakhlak mulia, kompeten, kreatif, dan berjiwa wirausaha. Dengan mengedepankan nilai-nilai keimanan dan ketakwaan, sekolah menghadirkan pembelajaran yang bermakna, inovatif, dan berorientasi pada pengembangan potensi peserta didik.\r\n\r\nMelalui penguatan kompetensi, kreativitas, serta kemitraan dengan dunia usaha dan dunia industri, SMK Muhammadiyah 6 Karanganyar mempersiapkan lulusan yang mandiri, profesional, adaptif, dan siap menghadapi tantangan dunia kerja maupun menciptakan peluang usaha.",
+    "sejarah": "SMK Muhammadiyah 6 Karanganyar merupakan lembaga pendidikan kejuruan yang berkomitmen dalam mengembangkan pendidikan berkualitas dengan berlandaskan nilai-nilai Islam dan kemuhammadiyahan. Sekolah ini hadir sebagai wadah bagi generasi muda untuk memperoleh pendidikan, mengembangkan keterampilan, serta membentuk karakter yang berakhlak mulia.\r\n\r\nDalam penyelenggaraan pendidikannya, SMK Muhammadiyah 6 Karanganyar terus berupaya meningkatkan kualitas pembelajaran, kompetensi peserta didik, kreativitas, dan jiwa kewirausahaan. Melalui penguatan kerja sama dengan dunia usaha dan dunia industri, sekolah berkomitmen menghasilkan lulusan yang kompeten, mandiri, profesional, serta siap menghadapi perkembangan zaman.",
+    "visi": "Mewujudkan Lulusan yang berakhlak  mulia, kompeten dan berjiwa wirausaha agar mampu bersaing di dunia usaha dan dunia industri",
+    "misi": "1. Menyelenggarakan pendidikan yang berlandaskan nilai-nilai keimanan dan ketaqwaan untuk membentuk karakter peserta didik yang berintegritas dan bertanggungjawab.\r\n2. Melaksanakan pembelajaran yang bermakna, mendalam dan menyenangkan guna mengembangkan potensi peserta didik secara optimal\r\n3. Menumbuhkan budaya berpikir kritis, kreatif, komunikatif dan kolaboratif sebagai bekal menghadapi tantangan zaman\r\n4. Menumbuhkan jiwa kewirausahaan melalui pembelajaran, praktek dan pengembangan usaha.\r\nMenjalin kemitraan dengan dunia usaha, dunia industri dan masyarakat untuk menghasilkan lulusan yang siap berkontribusi bagi kemajuan bangsa.",
+    "logo": "sekolah/logo/LOGO_SMK_M_6_gREsoyX.png",
+    "alamat": "Jl.Ir.H.Juanda,Jengglong.Karanganyar",
+    "email": "smkmuh6karanganyar@yahoo.com",
+    "nomor_telepon": "0271494540",
+    "nama_kepala_sekolah": "Sri Wahyanti",
+    "jabatan_kepala_sekolah": "Kepala Sekolah",
+    "sambutan_kepala_sekolah": "Assalamu’alaikum Warahmatullahi Wabarakatuh.\r\nAlhamdulillahirabbil ‘alamin, segala puji bagi Allah SWT atas limpahan rahmat dan karunia-Nya. Shalawat serta salam semoga senantiasa tercurah kepada junjungan kita Nabi Muhammad SAW.\r\nSelamat datang di portal resmi SMK Muhammadiyah 6 Karanganyar. Sebagai amal usaha pendidikan di bawah naungan Persyarikatan Muhammadiyah, kami berkomitmen mencetak generasi vokasi yang unggul dalam penguasaan teknologi, mandiri, serta berakhlak mulia. Dengan dukungan tenaga pendidik profesional dan pembelajaran berbasis industri di bidang Teknik Audio Video, Teknik Kendaraan Ringan, serta Teknik Komputer dan Jaringan, kami siap membekali peserta didik agar kompeten dan siap bersaing di dunia kerja maupun berwirausaha.\r\nSemoga media informasi ini bermanfaat bagi seluruh siswa, orang tua, dan masyarakat luas. Mari bersama-sama memajukan pendidikan demi melahirkan lulusan yang cerdas, berkarakter Islami, dan berkemajuan.\r\nWassalamu’alaikum Warahmatullahi Wabarakatuh.",
+    "foto_kepala_sekolah": "sekolah/kepala_sekolah/Sri_SugiyantiS.Pd.png",
+    "latitude": "-759.2453300",
+    "longitude": "110.9556217",
+    "google_maps_url": "https://maps.app.goo.gl/NqSVyBbLrmmL7wEb9",
+    "diperbarui_pada": "2026-12-24T19:17:46.303Z"
   }
 },
 {
@@ -152,11 +148,11 @@
     "slug": "workshop-digital-marketing-dan-kewirausahaan-siswa",
     "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
     "ringkasan": "Membekali siswa dengan keterampilan wirausaha digital modern melalui workshop interaktif bersama praktisi.",
-    "isi": "Sebagai bagian dari program pengembangan keterampilan abad 21, sekolah mengadakan workshop kewirausahaan dan digital marketing bagi seluruh siswa kelas XI. Kegiatan ini menghadirkan narasumber ahli di bidang pemasaran digital dan pengusaha muda sukses. Para peserta diajak memahami dasar-dasar pembuatan konten promosi, strategi penjualan melalui media sosial, serta manajemen keuangan sederhana untuk usaha rintisan (startup). Antusiasme siswa terlihat sangat tinggi saat sesi praktik pembuatan toko online dan diskusi interaktif. Kepala sekolah berharap melalui kegiatan ini, lulusan sekolah tidak hanya siap melanjutkan kuliah tetapi juga siap mandiri secara finansial.",
-    "tanggal_publikasi": "2026-12-05T18:57:59.722Z",
+    "isi": "Sebagai bagian dari upaya meningkatkan kualitas pendidikan serta mengembangkan keterampilan abad 21, SMK Muhammadiyah 6 Karanganyar menyelenggarakan kegiatan workshop kewirausahaan dan digital marketing yang diikuti oleh seluruh siswa kelas XI. Kegiatan ini bertujuan untuk membekali peserta didik dengan pengetahuan dan keterampilan praktis di bidang kewirausahaan, khususnya dalam menghadapi perkembangan teknologi digital dan persaingan dunia usaha yang semakin kompetitif.\r\n\r\nWorkshop tersebut menghadirkan narasumber yang berpengalaman di bidang pemasaran digital serta pengusaha muda yang telah berhasil mengembangkan usahanya melalui pemanfaatan teknologi. Kehadiran para narasumber diharapkan dapat memberikan wawasan baru sekaligus motivasi kepada para siswa agar berani mencoba, berinovasi, dan mengembangkan potensi diri dalam bidang kewirausahaan sejak dini.\r\n\r\nDalam kegiatan ini, para peserta mendapatkan berbagai materi menarik, mulai dari pengenalan konsep dasar kewirausahaan, teknik pembuatan konten promosi yang kreatif dan menarik, strategi pemasaran produk melalui media sosial, hingga pemanfaatan berbagai platform digital untuk memperluas jangkauan pasar. Selain itu, siswa juga diberikan pemahaman mengenai pentingnya membangun identitas merek (branding), menentukan target konsumen, serta menyusun strategi penjualan yang efektif agar produk yang ditawarkan mampu bersaing di pasaran.\r\n\r\nTidak hanya berfokus pada pemasaran, workshop ini juga memberikan pembelajaran mengenai manajemen keuangan sederhana bagi usaha rintisan atau startup. Para siswa diperkenalkan dengan cara mengelola modal usaha, mencatat pemasukan dan pengeluaran, menghitung keuntungan, serta memisahkan keuangan pribadi dengan keuangan usaha. Materi tersebut menjadi bekal penting agar siswa mampu memahami pengelolaan bisnis secara lebih terencana dan bertanggung jawab.\r\n\r\nSuasana kegiatan berlangsung dengan penuh antusiasme dan interaktif. Hal tersebut terlihat ketika para siswa mengikuti sesi praktik pembuatan konten promosi serta simulasi pembuatan toko online. Dengan pendampingan langsung dari narasumber, peserta diajak untuk mencoba membuat tampilan produk, menyusun deskripsi penjualan, menentukan harga, serta memanfaatkan media sosial sebagai sarana promosi dan komunikasi dengan calon pelanggan. Sesi diskusi dan tanya jawab juga berlangsung aktif karena banyak siswa yang tertarik untuk mengetahui lebih jauh mengenai peluang usaha yang dapat dikembangkan sesuai dengan minat dan kemampuan masing-masing.\r\n\r\nMelalui kegiatan ini, siswa diharapkan tidak hanya memperoleh pemahaman secara teori, tetapi juga mampu menerapkan ilmu yang telah dipelajari dalam kehidupan sehari-hari. Pengalaman praktik yang diberikan menjadi salah satu langkah untuk menumbuhkan keberanian, kreativitas, kemandirian, serta kemampuan memecahkan masalah dalam menghadapi tantangan dunia usaha.\r\n\r\nKepala SMK Muhammadiyah 6 Karanganyar menyampaikan harapannya agar kegiatan semacam ini dapat menjadi sarana pengembangan potensi peserta didik sekaligus membentuk generasi muda yang produktif dan memiliki daya saing. Pendidikan kejuruan tidak hanya diarahkan untuk mempersiapkan lulusan agar siap memasuki dunia kerja atau melanjutkan pendidikan ke jenjang perguruan tinggi, tetapi juga harus mampu menciptakan lulusan yang mandiri, kreatif, dan memiliki keberanian untuk membangun usaha sendiri.\r\n\r\nDengan terselenggaranya workshop kewirausahaan dan digital marketing ini, SMK Muhammadiyah 6 Karanganyar terus menunjukkan komitmennya dalam mewujudkan lulusan yang berakhlak mulia, kompeten, dan berjiwa wirausaha. Diharapkan ilmu serta pengalaman yang diperoleh melalui kegiatan ini dapat menjadi bekal berharga bagi para siswa untuk menghadapi tantangan masa depan, memanfaatkan peluang di era digital, serta berkontribusi dalam menciptakan lapangan pekerjaan bagi masyarakat.",
+    "tanggal_publikasi": "2026-12-05T18:57:59Z",
     "status": true,
     "dibuat_pada": "2026-12-05T18:57:59.763Z",
-    "diperbarui_pada": "2026-12-05T18:57:59.763Z"
+    "diperbarui_pada": "2026-12-24T15:17:23.795Z"
   }
 },
 {
@@ -274,9 +270,9 @@
   "model": "akademik.ekstrakurikuler",
   "pk": 3,
   "fields": {
-    "nama": "Basket",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Kegiatan olahraga basket untuk siswa.",
+    "nama": "Futsal",
+    "gambar": "ekstrakurikuler/Keikutsertaan_Lomba_Futsal_2023.png",
+    "deskripsi": "Keikutsertaan Lomba Futsal 2023",
     "jadwal": "Rabu 15.00 - 17.00",
     "pembina": "Pak Ahmad Hidayat",
     "aktif": true,
@@ -301,12 +297,12 @@
   "pk": 5,
   "fields": {
     "nama": "Sepak Bola",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Kegiatan olahraga sepak bola untuk mengembangkan bakat berprestasi.",
     "jadwal": "Selasa 15.00 - 17.00",
     "pembina": "Pak Rudi Hartono",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.125Z"
+    "dibuat_pada": "2026-12-24T15:14:58.271Z"
   }
 },
 {
@@ -314,12 +310,12 @@
   "pk": 6,
   "fields": {
     "nama": "Badminton",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Latihan bulu tangkis untuk melatih refleks dan kecepatan gerak siswa.",
     "jadwal": "Kamis 14.00 - 16.00",
     "pembina": "Bu Lina Marlina",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.128Z"
+    "dibuat_pada": "2026-12-24T15:14:58.282Z"
   }
 },
 {
@@ -327,12 +323,12 @@
   "pk": 7,
   "fields": {
     "nama": "Paskibraka",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Pasukan pengibar bendera pusaka untuk melatih kesetiaan dan cinta tanah air.",
     "jadwal": "Senin 07.00 - 09.00",
     "pembina": "Pak Agus Supriyanto",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.131Z"
+    "dibuat_pada": "2026-12-24T15:14:58.287Z"
   }
 },
 {
@@ -340,12 +336,12 @@
   "pk": 8,
   "fields": {
     "nama": "Musik",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Kegiatan musik untuk melatih kreativitas dan bakat bermain alat musik siswa.",
     "jadwal": "Rabu 14.00 - 16.00",
     "pembina": "Bu Maya Sari",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.134Z"
+    "dibuat_pada": "2026-12-24T15:14:58.292Z"
   }
 },
 {
@@ -353,12 +349,12 @@
   "pk": 9,
   "fields": {
     "nama": "Robotika",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Pemrograman dan pembuatan robot untuk melatih pemikiran komputasi siswa.",
     "jadwal": "Jumat 15.00 - 17.00",
     "pembina": "Pak Dedi Kurniawan",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.137Z"
+    "dibuat_pada": "2026-12-24T15:14:58.296Z"
   }
 },
 {
@@ -366,12 +362,12 @@
   "pk": 10,
   "fields": {
     "nama": "Bahasa Inggris",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Pelatihan berbicara Bahasa Inggris untuk keterampilan berkomunikasi internasional.",
     "jadwal": "Sabtu 09.00 - 11.00",
     "pembina": "Bu Ratna Dewi",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.140Z"
+    "dibuat_pada": "2026-12-24T15:14:58.301Z"
   }
 },
 {
@@ -379,12 +375,12 @@
   "pk": 11,
   "fields": {
     "nama": "Pencak Silat",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Bela diri tradisional Indonesia untuk melatih disiplin dan pertahanan diri.",
     "jadwal": "Selasa 14.00 - 16.00",
     "pembina": "Pak Haryono",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.143Z"
+    "dibuat_pada": "2026-12-24T15:14:58.304Z"
   }
 },
 {
@@ -392,12 +388,12 @@
   "pk": 12,
   "fields": {
     "nama": "Seni Rupa",
-    "gambar": "fasilitas/unnamed_1.jpg",
+    "gambar": "",
     "deskripsi": "Menggambar dan melukis untuk melatih kreativitas serta ekspresi artistik siswa.",
     "jadwal": "Kamis 15.00 - 17.00",
     "pembina": "Bu Intan Permata",
     "aktif": true,
-    "dibuat_pada": "2026-12-05T03:44:36.146Z"
+    "dibuat_pada": "2026-12-24T15:14:58.308Z"
   }
 },
 {
@@ -618,6 +614,240 @@
     "pesan": "test kontak",
     "sudah_dibaca": false,
     "dibuat_pada": "2026-12-04T16:35:23.313Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-12-24T05:48:53.218Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "1",
+    "object_repr": "SMA MUHAMMADIYAH 5 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Nama kepala sekolah\", \"Jabatan kepala sekolah\", \"Sambutan kepala sekolah\", \"Foto kepala sekolah\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-12-24T05:50:30.945Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "1",
+    "object_repr": "SMA MUHAMMADIYAH 5 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Nama kepala sekolah\", \"Jabatan kepala sekolah\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-12-24T11:30:50.047Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "1",
+    "object_repr": "SMA MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Nama sekolah\", \"Nama singkat\", \"Visi\", \"Misi\", \"Alamat\", \"Email\", \"Nomor telepon\", \"Latitude\", \"Longitude\", \"Google maps url\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-12-24T11:34:14.647Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "1",
+    "object_repr": "SMA MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Logo\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-12-24T11:35:21.312Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "1",
+    "object_repr": "SMA MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-12-24T11:43:32.529Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}, {\"added\": {\"name\": \"Hero Slide\", \"object\": \"SMK MUHAMMADIYAH 6 KARANGANYAR - Slide 0\"}}, {\"added\": {\"name\": \"Hero Slide\", \"object\": \"SMK MUHAMMADIYAH 6 KARANGANYAR - Slide 0\"}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-12-24T11:44:32.410Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Misi\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-12-24T11:48:15.695Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Deskripsi\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2026-12-24T12:59:11.211Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Tentang sekolah\", \"Sejarah\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2026-12-24T13:02:56.498Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "akademik",
+      "ekstrakurikuler"
+    ],
+    "object_id": "3",
+    "object_repr": "Futsal",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Nama\", \"Gambar\", \"Deskripsi\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2026-12-24T14:27:14.729Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Deskripsi\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2026-12-24T15:17:23.799Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "berita",
+      "berita"
+    ],
+    "object_id": "6",
+    "object_repr": "Workshop Digital Marketing dan Kewirausahaan Siswa",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Isi\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2026-12-24T19:17:46.327Z",
+    "user": [
+      "admin"
+    ],
+    "content_type": [
+      "profil_sekolah",
+      "profilsekolah"
+    ],
+    "object_id": "2",
+    "object_repr": "SMK MUHAMMADIYAH 6 KARANGANYAR",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Jabatan kepala sekolah\"]}}]"
   }
 }
 ]
