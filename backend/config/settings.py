@@ -199,3 +199,6 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+
+SITE_URL = "https://tugas-aum-smkmuh6karanganyar.vercel.app"
