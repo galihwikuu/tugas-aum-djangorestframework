@@ -31,7 +31,7 @@ function NewsImage({ item, className = "" }) {
   );
 }
 
-export default function HomeContent({ sekolah, beritaTampil, beritaUtama, beritaSamping, fasilitasTampil }) {
+export default function HomeContent({ sekolah, beritaTampil, beritaUtama, beritaSamping, jurusanTampil }) {
   const fasilitasGridRef = useRef(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(false);
@@ -187,7 +187,7 @@ export default function HomeContent({ sekolah, beritaTampil, beritaUtama, berita
       cancelAnimationFrame(autoSlideRef.current);
       cancelAnimationFrame(animRef.current);
     };
-  }, [fasilitasTampil.length]);
+  }, [jurusanTampil.length]);
 
   const scrollLeft = () => slideCard(-1);
   const scrollRight = () => slideCard(1);
@@ -276,47 +276,50 @@ export default function HomeContent({ sekolah, beritaTampil, beritaUtama, berita
         </div>
       </section>
 
-      {/* SECTION FASILITAS */}
+      {/* SECTION JURUSAN */}
       <section className="fasilitas-section">
         <div className="container">
           <div className="section-heading">
             <div>
-              <span className="section-label">FASILITAS SEKOLAH</span>
-              <h2>Fasilitas</h2>
+              <span className="section-label">PROGRAM KEAHLIAN</span>
+              <h2>Jurusan Pilihan</h2>
               <p>
-                Beragam fasilitas pendukung untuk kenyamanan dan
-                kesuksesan belajar peserta didik.
+                Pilihan program keahlian unggulan untuk mempersiapkan masa depan karier Anda.
               </p>
             </div>
 
-            <Link href="/fasilitas" className="view-all">
-              Lihat Semua Fasilitas →
+            <Link href="/jurusan" className="view-all">
+              Lihat Semua Jurusan →
             </Link>
           </div>
 
-          {fasilitasTampil.length > 0 ? (
+          {jurusanTampil.length > 0 ? (
             <>
               <div className="fasilitas-carousel-wrapper">
                 <div
                   className="fasilitas-grid"
                   ref={fasilitasGridRef}
                 >
-                  {fasilitasTampil.map((item) => (
+                  {jurusanTampil.map((item) => (
                     <article className="fasilitas-card" key={item.id}>
                       {item.gambar ? (
-                        <img
-                          src={getMediaUrl(item.gambar)}
-                          alt={item.nama}
-                          className="fasilitas-image"
-                        />
+                        <Link href={`/jurusan/${item.slug}`}>
+                          <img
+                            src={getMediaUrl(item.gambar)}
+                            alt={item.nama}
+                            className="fasilitas-image"
+                          />
+                        </Link>
                       ) : (
                         <div className="fasilitas-placeholder">
-                          Fasilitas Sekolah
+                          Program Keahlian
                         </div>
                       )}
 
                       <div className="fasilitas-body">
-                        <h3>{item.nama}</h3>
+                        <Link href={`/jurusan/${item.slug}`} style={{ textDecoration: "none", color: "inherit" }}>
+                          <h3>{item.nama}</h3>
+                        </Link>
                         {item.deskripsi && (
                           <p className="fasilitas-description">
                             {item.deskripsi}
@@ -330,7 +333,7 @@ export default function HomeContent({ sekolah, beritaTampil, beritaUtama, berita
             </>
           ) : (
             <p className="empty-news">
-              Belum ada fasilitas yang tersedia.
+              Belum ada data jurusan yang tersedia.
             </p>
           )}
         </div>

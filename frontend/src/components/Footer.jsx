@@ -43,7 +43,7 @@ export default async function Footer() {
           <Link href="/">Beranda</Link>
           <Link href="/profil">Profil Sekolah</Link>
           <Link href="/berita">Berita</Link>
-          <Link href="/fasilitas">Fasilitas</Link>
+          <Link href="/jurusan">Jurusan</Link>
           <Link href="/ekstrakurikuler">Ekstrakurikuler</Link>
           <Link href="/kontak">Kontak</Link>
         </div>

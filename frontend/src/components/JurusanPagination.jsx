@@ -1,19 +1,18 @@
-
 "use client";
 
 import { useState } from "react";
 import Link from "next/link";
 import { getMediaUrl } from "@/services/akademikService";
 
-const ITEMS_PER_PAGE = 9;
+const ITEMS_PER_PAGE = 6;
 
-export default function FasilitasPagination({ fasilitas }) {
+export default function JurusanPagination({ jurusan }) {
   const [currentPage, setCurrentPage] = useState(1);
 
-  const totalPages = Math.ceil(fasilitas.length / ITEMS_PER_PAGE);
+  const totalPages = Math.ceil(jurusan.length / ITEMS_PER_PAGE);
 
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-  const fasilitasTampil = fasilitas.slice(
+  const jurusanTampil = jurusan.slice(
     startIndex,
     startIndex + ITEMS_PER_PAGE
   );
@@ -26,10 +25,10 @@ export default function FasilitasPagination({ fasilitas }) {
   return (
     <>
       <div className="fasilitas-grid">
-        {fasilitasTampil.map((item) => (
+        {jurusanTampil.map((item) => (
           <article className="fasilitas-card" key={item.id}>
             {item.gambar ? (
-              <Link href={`/fasilitas/${item.slug}`}>
+              <Link href={`/jurusan/${item.slug}`}>
                 <img
                   src={getMediaUrl(item.gambar)}
                   alt={item.nama}
@@ -38,18 +37,24 @@ export default function FasilitasPagination({ fasilitas }) {
               </Link>
             ) : (
               <div className="fasilitas-placeholder">
-                Fasilitas Sekolah
+                Program Keahlian
               </div>
             )}
 
             <div className="fasilitas-body">
-              <Link href={`/fasilitas/${item.slug}`}>
+              <Link href={`/jurusan/${item.slug}`}>
                 <h3>{item.nama}</h3>
               </Link>
 
               {item.deskripsi && (
                 <p className="fasilitas-description">
                   {item.deskripsi}
+                </p>
+              )}
+
+              {item.kompetensi && (
+                <p style={{ fontSize: "0.85rem", color: "#666", marginTop: "8px" }}>
+                  <strong>Kompetensi:</strong> {item.kompetensi}
                 </p>
               )}
             </div>
@@ -96,8 +101,8 @@ export default function FasilitasPagination({ fasilitas }) {
 
       <p className="pagination-info">
         Menampilkan {startIndex + 1}–
-        {Math.min(startIndex + ITEMS_PER_PAGE, fasilitas.length)} dari{" "}
-        {fasilitas.length} fasilitas
+        {Math.min(startIndex + ITEMS_PER_PAGE, jurusan.length)} dari{" "}
+        {jurusan.length} jurusan
       </p>
     </>
   );

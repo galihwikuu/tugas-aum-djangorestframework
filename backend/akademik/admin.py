@@ -1,5 +1,5 @@
 from django.contrib import admin
-from .models import Guru, Ekstrakurikuler, Fasilitas
+from .models import Guru, Ekstrakurikuler, Jurusan
 
 
 @admin.register(Guru)
@@ -30,8 +30,8 @@ class EkstrakurikulerAdmin(admin.ModelAdmin):
     list_editable = ('aktif',)
 
 
-@admin.register(Fasilitas)
-class FasilitasAdmin(admin.ModelAdmin):
+@admin.register(Jurusan)
+class JurusanAdmin(admin.ModelAdmin):
     list_display = (
         'nama',
         'aktif',

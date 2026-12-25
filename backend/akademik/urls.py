@@ -1,5 +1,5 @@
 from django.urls import path
-from .views import GuruListAPIView, EkstrakurikulerListAPIView, FasilitasListAPIView, FasilitasDetailAPIView
+from .views import GuruListAPIView, EkstrakurikulerListAPIView, JurusanListAPIView, JurusanDetailAPIView
 
 urlpatterns = [
     path('guru/', GuruListAPIView.as_view(), name='guru-list'),
@@ -9,13 +9,13 @@ urlpatterns = [
         name='ekstrakurikuler-list'
     ),
     path(
-        'fasilitas/',
-        FasilitasListAPIView.as_view(),
-        name='fasilitas-list'
+        'jurusan/',
+        JurusanListAPIView.as_view(),
+        name='jurusan-list'
     ),
     path(
-        'fasilitas/<slug:slug>/',
-        FasilitasDetailAPIView.as_view(),
-        name='fasilitas-detail'
+        'jurusan/<slug:slug>/',
+        JurusanDetailAPIView.as_view(),
+        name='jurusan-detail'
     ),
 ]

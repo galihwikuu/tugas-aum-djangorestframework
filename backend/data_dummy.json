@@ -397,211 +397,123 @@
   }
 },
 {
-  "model": "akademik.fasilitas",
+  "model": "akademik.jurusan",
   "pk": 1,
   "fields": {
-    "nama": "Komputer",
-    "slug": null,
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "",
-    "aktif": true,
-    "urutan": 0,
-    "dibuat_pada": "2026-12-04T17:08:10.789Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 2,
-  "fields": {
-    "nama": "AC Setiap kelas",
-    "slug": null,
-    "gambar": "fasilitas/unnamed_2.jpg",
-    "deskripsi": "",
-    "aktif": true,
-    "urutan": 0,
-    "dibuat_pada": "2026-12-04T17:08:31.148Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 3,
-  "fields": {
-    "nama": "Ruang Kelas",
-    "slug": "ruang-kelas",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Ruang kelas yang nyaman dan berkelas dengan AC dan LCD proyector.",
+    "nama": "Teknik Komputer dan Jaringan (TKJ)",
+    "slug": "teknik-komputer-dan-jaringan",
+    "gambar": "jurusan/tkj.jpg",
+    "deskripsi": "Program keahlian yang mempelajari cara merakit komputer, instalasi jaringan komputer, administrasi server, dan keamanan jaringan.",
+    "kompetensi": "Perakitan komputer, Instalasi LAN/WAN, Konfigurasi Mikrotik & Cisco, Cloud Computing",
+    "peluang_kerja": "Network Engineer, IT Support, System Administrator, Technopreneur",
     "aktif": true,
     "urutan": 1,
     "dibuat_pada": "2026-12-05T03:44:36.054Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 4,
+  "model": "akademik.jurusan",
+  "pk": 2,
   "fields": {
-    "nama": "Laboratorium IPA",
-    "slug": "laboratorium-ipa",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Laboratorium lengkap untuk praktikum ilmu pengetahuan alam.",
+    "nama": "Rekayasa Perangkat Lunak (RPL)",
+    "slug": "rekayasa-perangkat-lunak",
+    "gambar": "jurusan/rpl.jpg",
+    "deskripsi": "Program keahlian yang berfokus pada pembuatan, pengembangan, pemeliharaan, dan manajemen kualitas perangkat lunak/aplikasi.",
+    "kompetensi": "Pemrograman Web & Mobile, Desain Basis Data, Algoritma & Struktur Data, UI/UX Design",
+    "peluang_kerja": "Software Developer, Web Developer, Mobile App Developer, Software Tester",
     "aktif": true,
     "urutan": 2,
     "dibuat_pada": "2026-12-05T03:44:36.060Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 5,
+  "model": "akademik.jurusan",
+  "pk": 3,
   "fields": {
-    "nama": "Perpustakaan",
-    "slug": "perpustakaan",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Perpustakaan dengan beragam koleksi buku dan ruang baca yang nyaman.",
+    "nama": "Akuntansi dan Keuangan Lembaga (AKL)",
+    "slug": "akuntansi-dan-keuangan-lembaga",
+    "gambar": "jurusan/akl.jpg",
+    "deskripsi": "Program keahlian yang membekali siswa dengan keterampilan pencatatan, pengolahan, dan penyusunan laporan keuangan perusahaan.",
+    "kompetensi": "Akuntansi Keuangan, Komputer Akuntansi (MyOB/Accurate), Perpajakan, Perbankan Dasar",
+    "peluang_kerja": "Staf Akuntansi, Kasir, Teller Bank, Tax Assistant, Wirausaha",
     "aktif": true,
     "urutan": 3,
     "dibuat_pada": "2026-12-05T03:44:36.063Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 6,
+  "model": "akademik.jurusan",
+  "pk": 4,
   "fields": {
-    "nama": "Lapangan Olahraga",
-    "slug": "lapangan-olahraga",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Lapangan futsal dan bola Basket untuk kegiatan olahraga siswa.",
+    "nama": "Manajemen Perkantoran dan Layanan Bisnis (MPLB)",
+    "slug": "manajemen-perkantoran-dan-layanan-bisnis",
+    "gambar": "jurusan/mplb.jpg",
+    "deskripsi": "Program keahlian yang mempelajari pengelolaan administrasi kantor, korespondensi, kearsipan, dan pelayanan prima kepada publik.",
+    "kompetensi": "Administrasi Perkantoran, Kearsipan Digital, Public Relations, Otomasi Perkantoran",
+    "peluang_kerja": "Sekretaris, Administrasi Kantor, Resepsionis, Customer Service",
     "aktif": true,
     "urutan": 4,
     "dibuat_pada": "2026-12-05T03:44:36.066Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 7,
+  "model": "akademik.jurusan",
+  "pk": 5,
   "fields": {
-    "nama": "Ruang Komputer",
-    "slug": "ruang-komputer",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Lab komputer dengan koneksi internet cepat untuk pembelajaran digital.",
+    "nama": "Teknik Kendaraan Ringan (TKR)",
+    "slug": "teknik-kendaraan-ringan",
+    "gambar": "jurusan/tkr.jpg",
+    "deskripsi": "Program keahlian yang mempelajari perawatan, perbaikan, dan overhaul mesin mobil serta kelistrikan otomotif.",
+    "kompetensi": "Tune-up Mesin Bensin & Diesel, Chasis & Pemindah Tenaga, Kelistrikan Otomotif, Engine Diagnostic",
+    "peluang_kerja": "Teknisi Bengkel Resmi, Service Advisor, Wirausaha Bengkel Mandiri",
     "aktif": true,
     "urutan": 5,
     "dibuat_pada": "2026-12-05T03:44:36.068Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 8,
+  "model": "akademik.jurusan",
+  "pk": 6,
   "fields": {
-    "nama": "Kantin Sekolah",
-    "slug": "kantin-sekolah",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Kantin yang menyediakan makanan dan minuman sehat dan terjangkau.",
+    "nama": "Desain Komunikasi Visual (DKV)",
+    "slug": "desain-komunikasi-visual",
+    "gambar": "jurusan/dkv.jpg",
+    "deskripsi": "Program keahlian yang mengembangkan kreativitas dalam seni rupa, desain grafis, fotografi, videografi, dan media interaktif.",
+    "kompetensi": "Desain Grafis (Photoshop/Illustrator), Fotografi & Videografi, Animasi 2D/3D, UI/UX",
+    "peluang_kerja": "Graphic Designer, Video Editor, Content Creator, Illustrator, Freelancer",
     "aktif": true,
     "urutan": 6,
     "dibuat_pada": "2026-12-05T03:44:36.071Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 9,
+  "model": "akademik.jurusan",
+  "pk": 7,
   "fields": {
-    "nama": "Auditorium Sekolah",
-    "slug": "auditorium-sekolah",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Auditorium luas untuk kegiatan upacara, pertemuan, dan pembelajaran besar.",
+    "nama": "Bisnis Daring dan Pemasaran (BDP)",
+    "slug": "bisnis-daring-dan-pemasaran",
+    "gambar": "jurusan/bdp.jpg",
+    "deskripsi": "Program keahlian yang mempelajari strategi pemasaran modern, e-commerce, digital marketing, dan penataan produk.",
+    "kompetensi": "Digital Marketing, E-Commerce Management, Penataan Produk (Visual Merchandising), Negosiasi Bisnis",
+    "peluang_kerja": "Digital Marketer, Social Media Specialist, Retail Manager, Entrepreneur",
     "aktif": true,
     "urutan": 7,
     "dibuat_pada": "2026-12-05T03:44:36.073Z"
   }
 },
 {
-  "model": "akademik.fasilitas",
-  "pk": 10,
+  "model": "akademik.jurusan",
+  "pk": 8,
   "fields": {
-    "nama": "Ruang BK",
-    "slug": "ruang-bk",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Ruang Bimbingan Konseling untuk konsultasi siswa.",
+    "nama": "Teknik Bisnis Sepeda Motor (TBSM)",
+    "slug": "teknik-bisnis-sepeda-motor",
+    "gambar": "jurusan/tbsm.jpg",
+    "deskripsi": "Program keahlian yang mempelajari perawatan dan perbaikan mesin sepeda motor injeksi serta manajemen bengkel.",
+    "kompetensi": "Overhaul Mesin Motor, Sistem Injeksi (EFI), Kelistrikan Sepeda Motor, Kewirausahaan Bengkel",
+    "peluang_kerja": "Teknisi Authorized Dealer, Wirausaha Bengkel Motor, Sparepart Specialist",
     "aktif": true,
     "urutan": 8,
     "dibuat_pada": "2026-12-05T03:44:36.076Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 11,
-  "fields": {
-    "nama": "Ruang UKS",
-    "slug": "ruang-uks",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Ruang Unit Kesehatan Sekolah untuk perawatan pertama.",
-    "aktif": true,
-    "urutan": 9,
-    "dibuat_pada": "2026-12-05T03:44:36.078Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 12,
-  "fields": {
-    "nama": "Parkir Sepeda Motor",
-    "slug": "parkir-sepeda-motor",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Area parkir luas untuk sepeda motor siswa dan guru.",
-    "aktif": true,
-    "urutan": 10,
-    "dibuat_pada": "2026-12-05T03:44:36.080Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 13,
-  "fields": {
-    "nama": "Toilet Siswa",
-    "slug": "toilet-siswa",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Fasilitas toilet yang bersih dan nyaman untuk siswa.",
-    "aktif": true,
-    "urutan": 11,
-    "dibuat_pada": "2026-12-05T03:44:36.083Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 14,
-  "fields": {
-    "nama": "Ruang Tata Usaha",
-    "slug": "ruang-tata-usaha",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Ruang administrasi sekolah untuk pelayanan administrasi.",
-    "aktif": true,
-    "urutan": 12,
-    "dibuat_pada": "2026-12-05T03:44:36.085Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 15,
-  "fields": {
-    "nama": "Taman Sekolah",
-    "slug": "taman-sekolah",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Taman hijau sebagai tempat istirahat dan pelestarian lingkungan.",
-    "aktif": true,
-    "urutan": 13,
-    "dibuat_pada": "2026-12-05T03:44:36.089Z"
-  }
-},
-{
-  "model": "akademik.fasilitas",
-  "pk": 16,
-  "fields": {
-    "nama": "Ruang Perpustakaan Digital",
-    "slug": "ruang-perpustakaan-digital",
-    "gambar": "fasilitas/unnamed_1.jpg",
-    "deskripsi": "Ruang perpustakaan dengan akses komputer dan internet.",
-    "aktif": true,
-    "urutan": 14,
-    "dibuat_pada": "2026-12-05T03:44:36.092Z"
   }
 },
 {

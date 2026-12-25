@@ -35,9 +35,9 @@ export async function getGuru() {
   }
 }
 
-export async function getFasilitas() {
+export async function getJurusan() {
   try {
-    const response = await api.get("/akademik/fasilitas/");
+    const response = await api.get("/akademik/jurusan/");
     return response.data;
   } catch (error) {
     console.warn(
@@ -48,9 +48,9 @@ export async function getFasilitas() {
   }
 }
 
-export async function getFasilitasDetail(slug) {
+export async function getJurusanDetail(slug) {
   try {
-    const response = await api.get(`/akademik/fasilitas/${slug}/`);
+    const response = await api.get(`/akademik/jurusan/${slug}/`);
     return response.data;
   } catch (error) {
     console.warn(

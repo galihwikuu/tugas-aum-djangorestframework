@@ -7,6 +7,7 @@ import { getMediaUrl } from "@/services/akademikService";
 const navLinks = [
   { label: "Beranda", href: "/" },
   { label: "Berita", href: "/berita" },
+  { label: "Jurusan", href: "/jurusan" },
   { label: "Ekstrakurikuler", href: "/ekstrakurikuler" },
   { label: "Kontak", href: "/kontak" },
 ];

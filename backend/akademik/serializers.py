@@ -1,5 +1,5 @@
 from rest_framework import serializers
-from .models import Guru, Ekstrakurikuler, Fasilitas
+from .models import Guru, Ekstrakurikuler, Jurusan
 
 
 class GuruSerializer(serializers.ModelSerializer):
@@ -14,7 +14,7 @@ class EkstrakurikulerSerializer(serializers.ModelSerializer):
         fields = '__all__' 
 
 
-class FasilitasSerializer(serializers.ModelSerializer):
+class JurusanSerializer(serializers.ModelSerializer):
     class Meta:
-        model = Fasilitas
+        model = Jurusan
         fields = '__all__'

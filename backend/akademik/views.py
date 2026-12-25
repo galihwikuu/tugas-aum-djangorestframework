@@ -1,8 +1,8 @@
 from rest_framework import generics
 from rest_framework.permissions import AllowAny
 
-from .models import Guru, Ekstrakurikuler, Fasilitas
-from .serializers import GuruSerializer, EkstrakurikulerSerializer, FasilitasSerializer
+from .models import Guru, Ekstrakurikuler, Jurusan
+from .serializers import GuruSerializer, EkstrakurikulerSerializer, JurusanSerializer
 
 
 class GuruListAPIView(generics.ListAPIView):
@@ -17,14 +17,14 @@ class EkstrakurikulerListAPIView(generics.ListAPIView):
     permission_classes = [AllowAny]
 
 
-class FasilitasListAPIView(generics.ListAPIView):
-    queryset = Fasilitas.objects.filter(aktif=True).order_by('urutan')
-    serializer_class = FasilitasSerializer
+class JurusanListAPIView(generics.ListAPIView):
+    queryset = Jurusan.objects.filter(aktif=True).order_by('urutan')
+    serializer_class = JurusanSerializer
     permission_classes = [AllowAny]
 
 
-class FasilitasDetailAPIView(generics.RetrieveAPIView):
-    queryset = Fasilitas.objects.filter(aktif=True)
-    serializer_class = FasilitasSerializer
+class JurusanDetailAPIView(generics.RetrieveAPIView):
+    queryset = Jurusan.objects.filter(aktif=True)
+    serializer_class = JurusanSerializer
     permission_classes = [AllowAny]
     lookup_field = 'slug'
