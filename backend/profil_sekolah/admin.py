@@ -2,15 +2,24 @@
 from django.contrib import admin
 from .models import ProfilSekolah, HeroSlide
 
+class ImageUploadHelpTextMixin:
+    def formfield_for_dbfield(self, db_field, request, **kwargs):
+        if db_field.get_internal_type() == "ImageField":
+            kwargs["help_text"] = (
+                "Perhatian: Ukuran gambar disarankan maksimal 1 MB per file. "
+                "Gunakan format JPG, JPEG, atau WebP agar upload lebih lancar."
+            )
 
-class HeroSlideInline(admin.TabularInline):
+        return super().formfield_for_dbfield(db_field, request, **kwargs)
+    
+class HeroSlideInline(ImageUploadHelpTextMixin, admin.TabularInline):
     model = HeroSlide
     extra = 1
     fields = ('image', 'caption', 'order', 'is_active')
 
 
 @admin.register(HeroSlide)
-class HeroSlideAdmin(admin.ModelAdmin):
+class HeroSlideAdmin(ImageUploadHelpTextMixin, admin.ModelAdmin):
     list_display = ('sekolah', 'caption', 'order', 'is_active', 'created_at')
     list_filter = ('is_active', 'sekolah')
     search_fields = ('sekolah__nama_sekolah', 'caption')
