@@ -6,6 +6,8 @@ export const dynamic = "force-dynamic";
 export default async function GuruPage() {
   const guru = await getGuru();
 
+  console.log("DATA GURU TERBARU:", guru);
+
   return (
     <>
       <section className="profile-hero">
