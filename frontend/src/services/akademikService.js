@@ -18,7 +18,7 @@ export async function getEkstrakurikuler() {
       "Backend tidak tersedia, menggunakan data default:",
       error.message
     );
-    return EKSTRAKURIKULER_DEFAULT;
+    return [];
   }
 }
 
