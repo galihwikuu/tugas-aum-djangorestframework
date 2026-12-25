@@ -3,7 +3,7 @@ from django.urls import path, include
 from django.conf import settings
 from django.conf.urls.static import static
 
-admin.site.site_url = "http://localhost:3000/"
+admin.site.site_url = "https://tugas-aum-smkmuh6karanganyar.vercel.app/"
 
 urlpatterns = [
     path("admin/", admin.site.urls),
