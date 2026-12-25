@@ -1,6 +1,8 @@
 
 import { getGuru, getMediaUrl } from "@/services/akademikService";
 
+export const dynamic = "force-dynamic";
+
 export default async function GuruPage() {
   const guru = await getGuru();
 
