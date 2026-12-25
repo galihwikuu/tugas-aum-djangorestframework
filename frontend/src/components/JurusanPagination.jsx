@@ -51,12 +51,6 @@ export default function JurusanPagination({ jurusan }) {
                   {item.deskripsi}
                 </p>
               )}
-
-              {item.kompetensi && (
-                <p style={{ fontSize: "0.85rem", color: "#666", marginTop: "8px" }}>
-                  <strong>Kompetensi:</strong> {item.kompetensi}
-                </p>
-              )}
             </div>
           </article>
         ))}
