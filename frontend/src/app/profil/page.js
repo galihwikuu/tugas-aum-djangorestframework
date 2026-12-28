@@ -43,11 +43,25 @@ export default async function ProfilPage() {
     );
   }
 
+  const gambarHero = sekolah.slides?.find((slide) => slide.image)?.image;
+
   return (
     <>
       {/* HERO */}
       <section className="profile-hero">
-        <div className="hero-overlay"></div>
+        <div
+          className="hero-overlay"
+          style={
+            gambarHero
+              ? {
+                  backgroundImage: `linear-gradient(rgba(10, 30, 50, 0.65), rgba(10, 30, 50, 0.65)), url("${getMediaUrl(gambarHero)}")`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  backgroundRepeat: "no-repeat",
+                }
+              : undefined
+          }
+        ></div>
         <div className="container">
           <div className="hero-content">
             <span className="profile-label">Tentang Sekolah</span>
