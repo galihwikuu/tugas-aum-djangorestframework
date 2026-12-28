@@ -6,6 +6,10 @@ Website profil sekolah dengan arsitektur terpisah:
 - **`frontend/`** — UI memakai **Next.js 16.5 + React 19**, mengambil data dari API backend.
 - **`docker-compose.yml`** — hanya menjalankan service database PostgreSQL (`db`). Backend dan frontend dijalankan langsung di host (bukan di container).
 
+## Demo
+
+**Link Demo:** [https://smk6muhkra.glyhwiquu.my.id/](https://smk6muhkra.glyhwiquu.my.id/)
+
 ## Struktur Proyek
 
 ```
