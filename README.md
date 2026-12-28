@@ -15,7 +15,7 @@ Demo: https://smk6muhkra.glyhwiquu.my.id/
 ### 1. Clone & salin env
 
 ```bash
-git clone https://github.com/l200240164-galihwikuu/tugas-aum-djangorestframework.git
+git clone https://github.com/galihwikuu/tugas-aum-djangorestframework.git
 cd tugas-aum-djangorestframework
 
 cp backend/.env.example backend/.env
