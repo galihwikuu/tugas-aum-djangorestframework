@@ -13,7 +13,7 @@ export default function HeroCarousel({ slides, nama, deskripsi }) {
       setActiveIndex((prev) => (prev + 1) % slideList.length);
     }, 5000);
     return () => clearInterval(id);
-  }, [slideList.length]);
+  }, [slideList.length, activeIndex]);
 
   const activeSlide = slideList.length ? slideList[activeIndex] : null;
 

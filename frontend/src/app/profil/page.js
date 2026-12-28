@@ -66,7 +66,7 @@ export default async function ProfilPage() {
           <div className="hero-content">
             <span className="profile-label">Tentang Sekolah</span>
             <h1>Profil Sekolah</h1>
-            <p>
+            <p className="hero-sub">
               Mengenal lebih dekat {sekolah.nama_sekolah}
             </p>
           </div>
