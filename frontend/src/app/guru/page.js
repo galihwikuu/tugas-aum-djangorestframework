@@ -39,7 +39,7 @@ export default async function GuruPage() {
 
           <h1>Guru dan Tenaga Pendidik</h1>
 
-          <p>
+          <p className="hero-sub">
             Mengenal para pendidik yang berperan dalam membimbing
             dan mengembangkan potensi peserta didik.
           </p>
