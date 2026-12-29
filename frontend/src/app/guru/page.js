@@ -1,16 +1,37 @@
 
 import { getGuru, getMediaUrl } from "@/services/akademikService";
+import { getProfilSekolah } from "@/services/sekolahService";
 
 export const dynamic = "force-dynamic";
 
 export default async function GuruPage() {
-  const guru = await getGuru();
+  const [guru, sekolah] = await Promise.all([
+    getGuru(),
+    getProfilSekolah().catch(() => null),
+  ]);
+
+  // Hero memakai satu foto saja: slide ke-2 dari hero beranda (index 1).
+  // Jika hanya ada satu slide, gunakan slide tersebut sebagai fallback.
+  const slideHero = sekolah?.slides?.[1] ?? sekolah?.slides?.[0];
+  const fotoHero = slideHero?.image ? getMediaUrl(slideHero.image) : "";
 
   console.log("DATA GURU TERBARU:", guru);
 
   return (
     <>
-      <section className="profile-hero">
+      <section
+        className="profile-hero"
+        style={
+          fotoHero
+            ? {
+                backgroundImage: `linear-gradient(rgba(10, 30, 50, 0.65), rgba(10, 30, 50, 0.65)), url("${fotoHero}")`,
+                backgroundSize: "cover",
+                backgroundPosition: "center",
+                backgroundRepeat: "no-repeat",
+              }
+            : undefined
+        }
+      >
         <div className="container">
           <span className="profile-label">
             SUMBER DAYA MANUSIA SEKOLAH
