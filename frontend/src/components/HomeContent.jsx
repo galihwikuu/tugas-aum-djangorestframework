@@ -352,13 +352,14 @@ export default function HomeContent({ sekolah, beritaTampil, beritaUtama, berita
         >
         <div className="container">
           <div className="pendaftaran-content">
-            <h2>Bergabunglah dengan Kami</h2>
+            <h2>Siap Kerja, Siap Kuliah, Siap Berkarya</h2>
             <p>
-              Daftarkan anak Anda sekarang dan berikan pendidikan terbaik untuk
-              masa depan yang cerah.
+              Bergabunglah dengan SMK Muhammadiyah 6 Karanganyar. Kuasai
+              keterampilan kejuruan lewat pembelajaran berbasis industri — dan
+              lulus sebagai lulusan yang kompeten, mandiri, dan berakhlak mulia.
             </p>
             <Link href="/ppdb" className="btn-pendaftaran">
-              Daftar Sekarang →
+              Daftar PPDB Sekarang →
             </Link>
           </div>
         </div>
