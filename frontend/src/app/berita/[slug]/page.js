@@ -9,7 +9,7 @@ export default async function BeritaDetailPage({ params }) {
 
   const [berita, semuaBerita] = await Promise.all([
     getBeritaDetail(slug),
-    getBerita(),
+    getBerita().catch(() => []),
   ]);
 
   if (!berita) {

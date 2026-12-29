@@ -11,12 +11,14 @@ export default function BeritaList({ beritaAwal }) {
   const [berita, setBerita] = useState(beritaAwal || []);
   const [keyword, setKeyword] = useState("");
   const [loading, setLoading] = useState(false);
+  const [searchError, setSearchError] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
 
   // Fungsi pencarian berita
   async function handleSearch(event) {
     event.preventDefault();
     setLoading(true);
+    setSearchError(false);
     setCurrentPage(1);
 
     try {
@@ -24,6 +26,7 @@ export default function BeritaList({ beritaAwal }) {
       setBerita(Array.isArray(hasil) ? hasil : []);
     } catch (error) {
       console.error("Gagal mencari berita:", error);
+      setSearchError(true);
       setBerita([]);
     } finally {
       setLoading(false);
@@ -172,7 +175,9 @@ export default function BeritaList({ beritaAwal }) {
         <p className="empty-news">
           {loading
             ? "Sedang mencari berita..."
-            : "Berita tidak ditemukan."}
+            : searchError
+              ? "Pencarian gagal. Periksa koneksi ke server lalu coba lagi."
+              : "Berita tidak ditemukan."}
         </p>
       )}
 
